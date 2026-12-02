@@ -1,4 +1,4 @@
-## Interface: 120105
+## Interface: 120107
 ## Title: DeathList
 ## Notes: Remembers who killed you in PvP and warns you when they're nearby.
 ## Author: Marris

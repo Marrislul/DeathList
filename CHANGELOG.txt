@@ -1,4 +1,3 @@
-0.0.1 beta
+0.0.2 beta
 
-- First public version.
-- Works in WoW Forever, retail, Classic Era, TBC Anniversary and Cata Classic.
+- updated for 12.1.7
